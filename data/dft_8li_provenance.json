@@ -1,0 +1,417 @@
+{
+  "H2_electronic_eV": -6.77279265,
+  "source_workbook": "original_T-gr-h2-storage.XLSX",
+  "source_note": "PBE-D2 total energies for eight-Li-decorated cells. At each calculated loading, the lowest available total energy was selected.",
+  "materials": {
+    "T-B2N2": {
+      "E0_eV": -141.55570003,
+      "states": [
+        {
+          "n": 1,
+          "Etotal_eV": -148.56522625,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 30,
+          "source_label": "1-H2@8Li@B2N2-2x2x1",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -0.2367335699999975,
+          "average_eads_eV_per_H2": -0.2367335699999975
+        },
+        {
+          "n": 4,
+          "Etotal_eV": -169.63011726,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 29,
+          "source_label": "4-H2@8Li@B2N2-2x2x1",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -0.9832466299999929,
+          "average_eads_eV_per_H2": -0.24581165749999823
+        },
+        {
+          "n": 8,
+          "Etotal_eV": -197.51191639,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 28,
+          "source_label": "8-H2@8Li@B2N2-2x2x1",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -1.77387516000001,
+          "average_eads_eV_per_H2": -0.22173439500000125
+        },
+        {
+          "n": 11,
+          "Etotal_eV": -218.44204884,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 27,
+          "source_label": "11-H2@8Li@B2N2-2x2x1",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -2.3856296600000064,
+          "average_eads_eV_per_H2": -0.21687542363636422
+        },
+        {
+          "n": 12,
+          "Etotal_eV": -225.21028458,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 26,
+          "source_label": "12-H2@8Li@B2N2-2x2x1",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -2.3810727500000013,
+          "average_eads_eV_per_H2": -0.19842272916666678
+        },
+        {
+          "n": 13,
+          "Etotal_eV": -232.02799441,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 25,
+          "source_label": "13-H2@8Li@B2N2-2x2x1",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -2.425989929999986,
+          "average_eads_eV_per_H2": -0.1866146099999989
+        },
+        {
+          "n": 14,
+          "Etotal_eV": -238.79420227,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 24,
+          "source_label": "14-H2@8Li@B2N2-2x2x1",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -2.419405139999995,
+          "average_eads_eV_per_H2": -0.1728146528571425
+        },
+        {
+          "n": 15,
+          "Etotal_eV": -245.38814585,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 23,
+          "source_label": "15-H2@8Li@B2N2-2x2x1",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -2.2405560699999967,
+          "average_eads_eV_per_H2": -0.14937040466666646
+        },
+        {
+          "n": 16,
+          "Etotal_eV": -252.31325244,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 10,
+          "source_label": "B2N2+8Li+H32+supercell",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -2.39287001000001,
+          "average_eads_eV_per_H2": -0.14955437562500062
+        },
+        {
+          "n": 17,
+          "Etotal_eV": -259.2116239113,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 16,
+          "source_label": "B2N2+8Li+H34+supercell",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -2.51844883130002,
+          "average_eads_eV_per_H2": -0.14814404890000119
+        },
+        {
+          "n": 20,
+          "Etotal_eV": -279.66031405,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 15,
+          "source_label": "B2N2+8Li+H40+supercell",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -2.648761019999995,
+          "average_eads_eV_per_H2": -0.13243805099999975
+        },
+        {
+          "n": 24,
+          "Etotal_eV": -306.85575268,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 12,
+          "source_label": "B2N2+8Li+H48+supercell",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -2.753029050000009,
+          "average_eads_eV_per_H2": -0.11470954375000038
+        },
+        {
+          "n": 28,
+          "Etotal_eV": -334.05537485,
+          "source_sheet": "B2N2+Li+H2",
+          "source_row": 11,
+          "source_label": "B2N2+8Li+H56+supercell",
+          "E0_eV": -141.55570003,
+          "delta_E_eV": -2.861480620000009,
+          "average_eads_eV_per_H2": -0.10219573642857174
+        }
+      ]
+    },
+    "T-B2C2": {
+      "E0_eV": -146.10073285,
+      "states": [
+        {
+          "n": 1,
+          "Etotal_eV": -153.06212484,
+          "source_sheet": "C2B2+Li+H2",
+          "source_row": 7,
+          "source_label": "1H2@8Li@C2B2",
+          "E0_eV": -146.10073285,
+          "delta_E_eV": -0.18859933999998102,
+          "average_eads_eV_per_H2": -0.18859933999998102
+        },
+        {
+          "n": 2,
+          "Etotal_eV": -160.00914916,
+          "source_sheet": "C2B2+Li+H2",
+          "source_row": 8,
+          "source_label": "2H2@8Li@C2B2",
+          "E0_eV": -146.10073285,
+          "delta_E_eV": -0.36283100999997764,
+          "average_eads_eV_per_H2": -0.18141550499998882
+        },
+        {
+          "n": 3,
+          "Etotal_eV": -166.9723593,
+          "source_sheet": "C2B2+Li+H2",
+          "source_row": 9,
+          "source_label": "3H2@8Li@C2B2",
+          "E0_eV": -146.10073285,
+          "delta_E_eV": -0.5532484999999774,
+          "average_eads_eV_per_H2": -0.18441616666665914
+        },
+        {
+          "n": 4,
+          "Etotal_eV": -173.93304182,
+          "source_sheet": "C2B2+Li+H2",
+          "source_row": 10,
+          "source_label": "4H2@8Li@C2B2",
+          "E0_eV": -146.10073285,
+          "delta_E_eV": -0.7411383699999838,
+          "average_eads_eV_per_H2": -0.18528459249999596
+        },
+        {
+          "n": 8,
+          "Etotal_eV": -201.71627781,
+          "source_sheet": "C2B2+Li+H2",
+          "source_row": 11,
+          "source_label": "8H2@8Li@C2B2",
+          "E0_eV": -146.10073285,
+          "delta_E_eV": -1.4332037599999907,
+          "average_eads_eV_per_H2": -0.17915046999999884
+        },
+        {
+          "n": 12,
+          "Etotal_eV": -230.10993745,
+          "source_sheet": "C2B2+Li+H2",
+          "source_row": 15,
+          "source_label": "12H2@8Li@C2B2-onC-conf2",
+          "E0_eV": -146.10073285,
+          "delta_E_eV": -2.735692799999967,
+          "average_eads_eV_per_H2": -0.22797439999999725
+        },
+        {
+          "n": 16,
+          "Etotal_eV": -257.71705716,
+          "source_sheet": "C2B2+Li+H2",
+          "source_row": 16,
+          "source_label": "16H2@8Li@C2B2",
+          "E0_eV": -146.10073285,
+          "delta_E_eV": -3.2516419100000036,
+          "average_eads_eV_per_H2": -0.20322761937500022
+        },
+        {
+          "n": 18,
+          "Etotal_eV": -271.3169422,
+          "source_sheet": "C2B2+Li+H2",
+          "source_row": 17,
+          "source_label": "18H2@8Li@C2B2",
+          "E0_eV": -146.10073285,
+          "delta_E_eV": -3.3059416500000083,
+          "average_eads_eV_per_H2": -0.18366342500000046
+        },
+        {
+          "n": 20,
+          "Etotal_eV": -284.92965329,
+          "source_sheet": "C2B2+Li+H2",
+          "source_row": 18,
+          "source_label": "20H2@8Li@C2B2",
+          "E0_eV": -146.10073285,
+          "delta_E_eV": -3.373067439999943,
+          "average_eads_eV_per_H2": -0.16865337199999714
+        }
+      ]
+    },
+    "T-C2Si2": {
+      "E0_eV": -127.85139635,
+      "states": [
+        {
+          "n": 1,
+          "Etotal_eV": -135.18732582,
+          "source_sheet": "C2Si2+Li+H2",
+          "source_row": 7,
+          "source_label": "1H2@8Li@C2Si2",
+          "E0_eV": -127.85139635,
+          "delta_E_eV": -0.5631368200000102,
+          "average_eads_eV_per_H2": -0.5631368200000102
+        },
+        {
+          "n": 2,
+          "Etotal_eV": -141.83483134,
+          "source_sheet": "C2Si2+Li+H2",
+          "source_row": 8,
+          "source_label": "2H2@8Li@C2Si2",
+          "E0_eV": -127.85139635,
+          "delta_E_eV": -0.4378496899999913,
+          "average_eads_eV_per_H2": -0.21892484499999565
+        },
+        {
+          "n": 3,
+          "Etotal_eV": -149.22879569,
+          "source_sheet": "C2Si2+Li+H2",
+          "source_row": 9,
+          "source_label": "3H2@8Li@C2Si2",
+          "E0_eV": -127.85139635,
+          "delta_E_eV": -1.0590213899999945,
+          "average_eads_eV_per_H2": -0.35300712999999817
+        },
+        {
+          "n": 4,
+          "Etotal_eV": -155.81086305,
+          "source_sheet": "C2Si2+Li+H2",
+          "source_row": 10,
+          "source_label": "4H2@8Li@C2Si2",
+          "E0_eV": -127.85139635,
+          "delta_E_eV": -0.8682960999999914,
+          "average_eads_eV_per_H2": -0.21707402499999784
+        },
+        {
+          "n": 8,
+          "Etotal_eV": -183.74551572,
+          "source_sheet": "C2Si2+Li+H2",
+          "source_row": 11,
+          "source_label": "8H2@8Li@C2Si2",
+          "E0_eV": -127.85139635,
+          "delta_E_eV": -1.711778169999981,
+          "average_eads_eV_per_H2": -0.21397227124999763
+        },
+        {
+          "n": 12,
+          "Etotal_eV": -211.36980929,
+          "source_sheet": "C2Si2+Li+H2",
+          "source_row": 12,
+          "source_label": "12H2@8Li@C2Si2",
+          "E0_eV": -127.85139635,
+          "delta_E_eV": -2.244901139999996,
+          "average_eads_eV_per_H2": -0.18707509499999966
+        },
+        {
+          "n": 16,
+          "Etotal_eV": -239.1520865,
+          "source_sheet": "C2Si2+Li+H2",
+          "source_row": 13,
+          "source_label": "16H2@8Li@C2Si2",
+          "E0_eV": -127.85139635,
+          "delta_E_eV": -2.9360077499999875,
+          "average_eads_eV_per_H2": -0.18350048437499922
+        },
+        {
+          "n": 20,
+          "Etotal_eV": -266.66556345,
+          "source_sheet": "C2Si2+Li+H2",
+          "source_row": 14,
+          "source_label": "20H2@8Li@C2Si2",
+          "E0_eV": -127.85139635,
+          "delta_E_eV": -3.3583140999999443,
+          "average_eads_eV_per_H2": -0.16791570499999722
+        }
+      ]
+    },
+    "T-C2Ge2": {
+      "E0_eV": -121.01019004,
+      "states": [
+        {
+          "n": 1,
+          "Etotal_eV": -129.00617813,
+          "source_sheet": "C2Ge2+Li+H2",
+          "source_row": 7,
+          "source_label": "1H2@8Li@C2Ge2",
+          "E0_eV": -121.01019004,
+          "delta_E_eV": -1.223195439999997,
+          "average_eads_eV_per_H2": -1.223195439999997
+        },
+        {
+          "n": 2,
+          "Etotal_eV": -135.30678917,
+          "source_sheet": "C2Ge2+Li+H2",
+          "source_row": 8,
+          "source_label": "2H2@8Li@C2Ge2",
+          "E0_eV": -121.01019004,
+          "delta_E_eV": -0.7510138300000033,
+          "average_eads_eV_per_H2": -0.37550691500000166
+        },
+        {
+          "n": 3,
+          "Etotal_eV": -142.99896611,
+          "source_sheet": "C2Ge2+Li+H2",
+          "source_row": 9,
+          "source_label": "3H2@8Li@C2Ge2",
+          "E0_eV": -121.01019004,
+          "delta_E_eV": -1.670398119999998,
+          "average_eads_eV_per_H2": -0.5567993733333326
+        },
+        {
+          "n": 4,
+          "Etotal_eV": -149.32056283,
+          "source_sheet": "C2Ge2+Li+H2",
+          "source_row": 10,
+          "source_label": "4H2@8Li@C2Ge2",
+          "E0_eV": -121.01019004,
+          "delta_E_eV": -1.2192021900000007,
+          "average_eads_eV_per_H2": -0.3048005475000002
+        },
+        {
+          "n": 8,
+          "Etotal_eV": -177.26324727,
+          "source_sheet": "C2Ge2+Li+H2",
+          "source_row": 11,
+          "source_label": "8H2@8Li@C2Ge2",
+          "E0_eV": -121.01019004,
+          "delta_E_eV": -2.0707160299999927,
+          "average_eads_eV_per_H2": -0.2588395037499991
+        },
+        {
+          "n": 12,
+          "Etotal_eV": -205.43362017,
+          "source_sheet": "C2Ge2+Li+H2",
+          "source_row": 12,
+          "source_label": "12H2@8Li@C2Ge2",
+          "E0_eV": -121.01019004,
+          "delta_E_eV": -3.1499183300000055,
+          "average_eads_eV_per_H2": -0.2624931941666671
+        },
+        {
+          "n": 16,
+          "Etotal_eV": -232.81675561,
+          "source_sheet": "C2Ge2+Li+H2",
+          "source_row": 13,
+          "source_label": "16H2@8Li@C2Ge2",
+          "E0_eV": -121.01019004,
+          "delta_E_eV": -3.441883169999997,
+          "average_eads_eV_per_H2": -0.2151176981249998
+        },
+        {
+          "n": 18,
+          "Etotal_eV": -244.11323919,
+          "source_sheet": "C2Ge2+Li+H2",
+          "source_row": 14,
+          "source_label": "18H2@8Li@C2Ge2",
+          "E0_eV": -121.01019004,
+          "delta_E_eV": -1.1927814499999982,
+          "average_eads_eV_per_H2": -0.06626563611111101
+        },
+        {
+          "n": 20,
+          "Etotal_eV": -255.42215754,
+          "source_sheet": "C2Ge2+Li+H2",
+          "source_row": 15,
+          "source_label": "20H2@8Li@C2Ge2",
+          "E0_eV": -121.01019004,
+          "delta_E_eV": 1.043885500000016,
+          "average_eads_eV_per_H2": 0.0521942750000008
+        }
+      ]
+    }
+  }
+}

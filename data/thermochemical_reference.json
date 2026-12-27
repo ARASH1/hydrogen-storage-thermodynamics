@@ -1,0 +1,264 @@
+{
+  "description": "Electronic total energies of the lowest-energy geometry among the calculated configurations at each loading.",
+  "source": "T-gr-h2-storage.XLSX, four 8Li + H2 sheets",
+  "H2_isolated_electronic_eV": -6.77279265,
+  "deltaS_ads_J_molK": -75.44,
+  "screen_Eads_max_eV_per_H2": -0.15,
+  "mass_H2_u": 2.01588,
+  "mass_clean_supercell_u": {
+    "T-B2C2": 238.088,
+    "T-C2Si2": 376.288,
+    "T-C2Ge2": 732.6479999999999,
+    "T-B2N2": 254.056
+  },
+  "source_janaf": {
+    "T_K": [
+      200,
+      250,
+      298.15,
+      300,
+      350,
+      400,
+      450,
+      500
+    ],
+    "S_J_molK": [
+      119.412,
+      125.64,
+      130.68,
+      130.858,
+      135.325,
+      139.216,
+      142.656,
+      145.737
+    ],
+    "HminusH298_kJ_mol": [
+      -2.774,
+      -1.378,
+      0.0,
+      0.053,
+      1.502,
+      2.959,
+      4.42,
+      5.882
+    ],
+    "H298minusH0_kJ_mol": 8.467
+  },
+  "materials": {
+    "T-B2C2": {
+      "E0_eV": -146.10073285,
+      "states": [
+        {
+          "n": 1,
+          "Etotal_eV": -153.06212484,
+          "average_adsorption_eV_per_H2": -0.18859933999998102
+        },
+        {
+          "n": 2,
+          "Etotal_eV": -160.00914916,
+          "average_adsorption_eV_per_H2": -0.18141550499998882
+        },
+        {
+          "n": 3,
+          "Etotal_eV": -166.9723593,
+          "average_adsorption_eV_per_H2": -0.18441616666665914
+        },
+        {
+          "n": 4,
+          "Etotal_eV": -173.93304182,
+          "average_adsorption_eV_per_H2": -0.18528459249999596
+        },
+        {
+          "n": 8,
+          "Etotal_eV": -201.71627781,
+          "average_adsorption_eV_per_H2": -0.17915046999999884
+        },
+        {
+          "n": 12,
+          "Etotal_eV": -230.10993745,
+          "average_adsorption_eV_per_H2": -0.22797439999999725
+        },
+        {
+          "n": 16,
+          "Etotal_eV": -257.71705716,
+          "average_adsorption_eV_per_H2": -0.20322761937500022
+        },
+        {
+          "n": 18,
+          "Etotal_eV": -271.3169422,
+          "average_adsorption_eV_per_H2": -0.18366342500000046
+        },
+        {
+          "n": 20,
+          "Etotal_eV": -284.92965329,
+          "average_adsorption_eV_per_H2": -0.16865337199999714
+        }
+      ]
+    },
+    "T-C2Si2": {
+      "E0_eV": -127.85139635,
+      "states": [
+        {
+          "n": 1,
+          "Etotal_eV": -135.18732582,
+          "average_adsorption_eV_per_H2": -0.5631368200000102
+        },
+        {
+          "n": 2,
+          "Etotal_eV": -141.83483134,
+          "average_adsorption_eV_per_H2": -0.21892484499999565
+        },
+        {
+          "n": 3,
+          "Etotal_eV": -149.22879569,
+          "average_adsorption_eV_per_H2": -0.35300712999999817
+        },
+        {
+          "n": 4,
+          "Etotal_eV": -155.81086305,
+          "average_adsorption_eV_per_H2": -0.21707402499999784
+        },
+        {
+          "n": 8,
+          "Etotal_eV": -183.74551572,
+          "average_adsorption_eV_per_H2": -0.21397227124999763
+        },
+        {
+          "n": 12,
+          "Etotal_eV": -211.36980929,
+          "average_adsorption_eV_per_H2": -0.18707509499999966
+        },
+        {
+          "n": 16,
+          "Etotal_eV": -239.1520865,
+          "average_adsorption_eV_per_H2": -0.18350048437499922
+        },
+        {
+          "n": 20,
+          "Etotal_eV": -266.66556345,
+          "average_adsorption_eV_per_H2": -0.16791570499999722
+        }
+      ]
+    },
+    "T-C2Ge2": {
+      "E0_eV": -121.01019004,
+      "states": [
+        {
+          "n": 1,
+          "Etotal_eV": -129.00617813,
+          "average_adsorption_eV_per_H2": -1.223195439999997
+        },
+        {
+          "n": 2,
+          "Etotal_eV": -135.30678917,
+          "average_adsorption_eV_per_H2": -0.37550691500000166
+        },
+        {
+          "n": 3,
+          "Etotal_eV": -142.99896611,
+          "average_adsorption_eV_per_H2": -0.5567993733333326
+        },
+        {
+          "n": 4,
+          "Etotal_eV": -149.32056283,
+          "average_adsorption_eV_per_H2": -0.3048005475000002
+        },
+        {
+          "n": 8,
+          "Etotal_eV": -177.26324727,
+          "average_adsorption_eV_per_H2": -0.2588395037499991
+        },
+        {
+          "n": 12,
+          "Etotal_eV": -205.43362017,
+          "average_adsorption_eV_per_H2": -0.2624931941666671
+        },
+        {
+          "n": 16,
+          "Etotal_eV": -232.81675561,
+          "average_adsorption_eV_per_H2": -0.2151176981249998
+        },
+        {
+          "n": 18,
+          "Etotal_eV": -244.11323919,
+          "average_adsorption_eV_per_H2": -0.06626563611111101
+        },
+        {
+          "n": 20,
+          "Etotal_eV": -255.42215754,
+          "average_adsorption_eV_per_H2": 0.0521942750000008
+        }
+      ]
+    },
+    "T-B2N2": {
+      "E0_eV": -141.55570003,
+      "states": [
+        {
+          "n": 1,
+          "Etotal_eV": -148.56522625,
+          "average_adsorption_eV_per_H2": -0.2367335699999975
+        },
+        {
+          "n": 4,
+          "Etotal_eV": -169.63011726,
+          "average_adsorption_eV_per_H2": -0.24581165749999823
+        },
+        {
+          "n": 8,
+          "Etotal_eV": -197.51191639,
+          "average_adsorption_eV_per_H2": -0.22173439500000125
+        },
+        {
+          "n": 11,
+          "Etotal_eV": -218.44204884,
+          "average_adsorption_eV_per_H2": -0.21687542363636422
+        },
+        {
+          "n": 12,
+          "Etotal_eV": -225.21028458,
+          "average_adsorption_eV_per_H2": -0.19842272916666678
+        },
+        {
+          "n": 13,
+          "Etotal_eV": -232.02799441,
+          "average_adsorption_eV_per_H2": -0.1866146099999989
+        },
+        {
+          "n": 14,
+          "Etotal_eV": -238.79420227,
+          "average_adsorption_eV_per_H2": -0.1728146528571425
+        },
+        {
+          "n": 15,
+          "Etotal_eV": -245.38814585,
+          "average_adsorption_eV_per_H2": -0.14937040466666646
+        },
+        {
+          "n": 16,
+          "Etotal_eV": -252.31325244,
+          "average_adsorption_eV_per_H2": -0.14955437562500062
+        },
+        {
+          "n": 17,
+          "Etotal_eV": -259.2116239113,
+          "average_adsorption_eV_per_H2": -0.14814404890000119
+        },
+        {
+          "n": 20,
+          "Etotal_eV": -279.66031405,
+          "average_adsorption_eV_per_H2": -0.13243805099999975
+        },
+        {
+          "n": 24,
+          "Etotal_eV": -306.85575268,
+          "average_adsorption_eV_per_H2": -0.11470954375000038
+        },
+        {
+          "n": 28,
+          "Etotal_eV": -334.05537485,
+          "average_adsorption_eV_per_H2": -0.10219573642857174
+        }
+      ]
+    }
+  }
+}
