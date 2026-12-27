@@ -1,8 +1,9 @@
 # Hydrogen storage thermodynamics
 
 The numerical data and Python programs accompany the manuscript
-*Loading-dependent hydrogen adsorption and delivery in lithium-decorated
-T-graphene-derived monolayers* by Fuat Bilican, Arash Mobaraki, Mahsa
+*Adsorption-based hydrogen storage in lithium-decorated
+T-graphene-derived monolayers: Loading-dependent energetics
+and hydrogen delivery* by Fuat Bilican, Arash Mobaraki, Mahsa
 Seyedmohammadzadeh, Sevgi Ozdemir Kart and Fatih Ersan.
 
 The programs calculate adsorption energies, equilibrium H₂ occupations and
