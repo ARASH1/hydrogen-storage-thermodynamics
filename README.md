@@ -1,16 +1,19 @@
 # Hydrogen storage thermodynamics
 
+# Hydrogen storage thermodynamics
+
 The numerical data and Python programs accompany the manuscript
 *Adsorption-based hydrogen storage in lithium-decorated
-T-graphene-derived monolayers: Loading-dependent energetics
-and hydrogen delivery* by Fuat Bilican, Arash Mobaraki, Mahsa
+T-graphene-derived monolayers: Loading-dependent energetics and
+hydrogen delivery* by Fuat Bilican, Arash Mobaraki, Mahsa
 Seyedmohammadzadeh, Sevgi Ozdemir Kart and Fatih Ersan.
 
-The programs calculate adsorption energies, equilibrium H₂ occupations and
-gravimetric hydrogen delivery from DFT total energies at different loadings.
-The repository includes the data for the four monolayers investigated in the
-manuscript and a separate calculator for other adsorption systems.
-
+The programs calculate adsorption energies, equilibrium H₂
+occupations and deliverable gravimetric hydrogen capacities
+from loading-dependent DFT total energies. The repository
+includes the numerical data for the four monolayers
+investigated in the manuscript and a general-purpose
+calculator for other hydrogen adsorption systems.
 ## Installation
 
 Download or clone this repository. From its root directory, install the
