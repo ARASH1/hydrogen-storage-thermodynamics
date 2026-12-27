@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite this repository and the associated manuscript."
+title: "Hydrogen storage thermodynamics: numerical data and Python scripts"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Bilican"
+    given-names: "Fuat"
+  - family-names: "Mobaraki"
+    given-names: "Arash"
+  - family-names: "Seyedmohammadzadeh"
+    given-names: "Mahsa"
+  - family-names: "Ozdemir Kart"
+    given-names: "Sevgi"
+  - family-names: "Ersan"
+    given-names: "Fatih"
+repository-code: "https://github.com/ARASH1/hydrogen-storage-thermodynamics"
+preferred-citation:
+  type: unpublished
+  title: "Adsorption-based hydrogen storage in lithium-decorated T-graphene-derived monolayers: Loading-dependent energetics and hydrogen delivery"
+  authors:
+    - family-names: "Bilican"
+      given-names: "Fuat"
+    - family-names: "Mobaraki"
+      given-names: "Arash"
+    - family-names: "Seyedmohammadzadeh"
+      given-names: "Mahsa"
+    - family-names: "Ozdemir Kart"
+      given-names: "Sevgi"
+    - family-names: "Ersan"
+      given-names: "Fatih"
